@@ -1,4 +1,4 @@
-# Romario Kavin 👋
+# Romario Kavin
 
 ## Full Stack Developer | Creative Technologist
 
@@ -34,11 +34,6 @@ I'm a passionate developer working at the intersection of design and technology.
 ### Gaming & Mobile
 ![UNITY](https://img.shields.io/badge/Unity-%2320232a.svg?style=for-the-badge&logo=unity&logoColor=white)
 ![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=for-the-badge&logo=android&logoColor=%a4c639)
-
-## 📈 GitHub Stats
-
-![RomarioKavin1's GitHub stats](https://github-readme-stats.vercel.app/api?username=RomarioKavin1&theme=merko&rank_icon=github&line_height=28&hide_border=true&include_all_commits=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=RomarioKavin1&layout=donut&theme=merko&hide_border=true)
 
 ## 🌐 Connect With Me
 
