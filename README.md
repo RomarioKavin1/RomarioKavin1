@@ -1,54 +1,46 @@
-# Romario Kavin
-
-## Full Stack Developer | Creative Technologist
-
-I'm a passionate developer working at the intersection of design and technology. I build innovative web and mobile solutions with a focus on clean code and exceptional user experiences.
-
 <div align="center">
-  <a href="https://commit-history.com/RomarioKavin1?metric=total">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/RomarioKavin1?theme=dark" />
-      <img alt="RomarioKavin1's commit history" src="https://commit-history.com/embed/RomarioKavin1" />
-    </picture>
-  </a>
+
+<a href="https://romariokav.in"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/hello-dark.svg" /><img alt="Hi, I'm Romario Kavin. Blockchain and full-stack engineer who also designs. Currently open to work." src="cards/hello-light.svg" /></picture></a>
+
+<a href="https://romariokav.in/timeline"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/timeline-dark.svg" /><img alt="My portfolio runs on BC and AD: BC is before Claude, AD is AI dependence, and 1 AD starts in Dec 2024. Every project sits on one timeline." src="cards/timeline-light.svg" /></picture></a>
+
+<a href="https://romariokav.in/travel"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/numbers-dark.svg" /><img alt="So far: 40 projects, 39 hackathons, 36 cities, 615,120 km travelled." src="cards/numbers-light.svg" /></picture></a>
+
+<a href="https://commit-history.com/RomarioKavin1?metric=total">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/RomarioKavin1?theme=dark" />
+    <img alt="RomarioKavin1's commit history" src="https://commit-history.com/embed/RomarioKavin1" />
+  </picture>
+</a>
+
+<a href="https://romariokav.in/projects?hl=1"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/highlights-dark.svg" /><img alt="The highlights" src="cards/highlights-light.svg" /></picture></a>
+<br>
+<a href="https://romariokav.in/projects/farhop"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/hl-farhop-dark.svg" /><img alt="Farhop: built for RevenueCat Shipaton 2026, live on the App Store" src="cards/hl-farhop-light.svg" /></picture></a>
+<br>
+<a href="https://romariokav.in/projects/kollateral"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/hl-kollateral-dark.svg" /><img alt="KOLlateral: finalist, ETHGlobal Lisbon" src="cards/hl-kollateral-light.svg" /></picture></a>
+<br>
+<a href="https://romariokav.in/projects/cheque-fi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/hl-cheque-fi-dark.svg" /><img alt="Cheque-Fi: 1st place, XRPL Hack the Block" src="cards/hl-cheque-fi-light.svg" /></picture></a>
+<br>
+<a href="https://romariokav.in/projects/wrldmap"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/hl-wrldmap-dark.svg" /><img alt="WrldMap: finalist, ETHGlobal Prague" src="cards/hl-wrldmap-light.svg" /></picture></a>
+<br>
+<a href="https://romariokav.in/projects/walletsheets"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/hl-walletsheets-dark.svg" /><img alt="WalletSheets: prize winner, ETHGlobal Trifecta" src="cards/hl-walletsheets-light.svg" /></picture></a>
+<br>
+<a href="https://romariokav.in/projects/weatherproof"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/hl-weatherproof-dark.svg" /><img alt="WeatherProof: finalist, ETHGlobal HackFS" src="cards/hl-weatherproof-light.svg" /></picture></a>
+<br>
+<a href="https://romariokav.in/projects/burn2earn"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/hl-burn2earn-dark.svg" /><img alt="Burn2Earn: top quality project, Chainlink" src="cards/hl-burn2earn-light.svg" /></picture></a>
+<br>
+
+<a href="https://romariokav.in/projects?view=matrix"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-dark.svg" /><img alt="What I build with: Ethereum, Solidity, TypeScript, Next.js, React, Tailwind, Swift, Hardhat, Foundry, AI agents, Claude and more." src="cards/stack-light.svg" /></picture></a>
+
+<a href="https://romariokav.in"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/sayhi-dark.svg" /><img alt="Say hi" src="cards/sayhi-light.svg" /></picture></a>
+<br>
+<a href="https://romariokav.in"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-portfolio-dark.svg" /><img alt="portfolio" src="cards/link-portfolio-light.svg" /></picture></a>
+<a href="https://romariokav.in/romario-kavin-resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-resume-dark.svg" /><img alt="resume" src="cards/link-resume-light.svg" /></picture></a>
+<a href="https://x.com/RomarioKavin"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-x-dark.svg" /><img alt="x" src="cards/link-x-light.svg" /></picture></a>
+<a href="https://www.linkedin.com/in/romariokavin"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-linkedin-dark.svg" /><img alt="linkedin" src="cards/link-linkedin-light.svg" /></picture></a>
+<a href="https://www.instagram.com/therealromariokavin"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-instagram-dark.svg" /><img alt="instagram" src="cards/link-instagram-light.svg" /></picture></a>
+<a href="mailto:romariokavinjr@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-email-dark.svg" /><img alt="email" src="cards/link-email-light.svg" /></picture></a>
+
 </div>
 
-## 🛠️ Technologies & Tools
-
-### Frontend Development
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-### Backend & Infrastructure
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-
-### Development Tools
-![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
-
-### Creative Suite
-![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
-![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white)
-![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white)
-
-### Gaming & Mobile
-![UNITY](https://img.shields.io/badge/Unity-%2320232a.svg?style=for-the-badge&logo=unity&logoColor=white)
-![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=for-the-badge&logo=android&logoColor=%a4c639)
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/romariokavin)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/RomarioKavin1)
-[![Portfolio](https://img.shields.io/website?url=https%3A%2F%2Fwww.romariokav.in&up_message=View%20Now&down_message=Down&logo=google)](https://www.romariokav.in)
-
----
-💡 Open for collaboration on innovative projects! Feel free to reach out if you'd like to work together.
+<!-- cards are drawn by scripts/cards.py (python, fonttools) in the style of the commit-history.com chart -->
