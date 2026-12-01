@@ -4,6 +4,15 @@
 
 I'm a passionate developer working at the intersection of design and technology. I build innovative web and mobile solutions with a focus on clean code and exceptional user experiences.
 
+<div align="center">
+  <a href="https://commit-history.com/RomarioKavin1?metric=total">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/RomarioKavin1?theme=dark" />
+      <img alt="RomarioKavin1's commit history" src="https://commit-history.com/embed/RomarioKavin1" />
+    </picture>
+  </a>
+</div>
+
 ## 🛠️ Technologies & Tools
 
 ### Frontend Development
